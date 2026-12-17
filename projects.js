@@ -12,15 +12,36 @@
 window.LARRINA_PROJECTS = [
   {
     id: 'larriverse', name: 'LarriVerse Arcade', category: 'games',
-    description: 'Play growing worlds of science, dinosaur discovery, creativity, road safety, gardens and problem-solving. Free learning adventures with device-local progress.',
+    description: 'Explore colorful educational games, science missions, dinosaur discovery, creativity, road safety, gardens and problem-solving. Free learning adventures with device-local progress.',
     badge: 'FREE TO PLAY', icon: '🎮', color: 'violet', status: 'public',
     href: 'https://larrinamsalva.github.io/larriverse-arcade/', sourceHref: 'https://github.com/larrinamsalva/larriverse-arcade', action: 'Play the arcade', featured: true,
     keywords: 'educational kids teens word search sudoku learning worlds play game dinosaurs dino science 3d'
   },
   {
+    id: 'laughrina', name: 'Laughrina’s GiggleVerse', category: 'creative',
+    description: 'Explore seven playful family worlds, create funny posters and characters, practice comedy and enjoy the original Laughrina studio.',
+    badge: 'COMEDY & CREATIVITY', icon: '🌻', color: 'gold', status: 'public',
+    href: 'https://laughrina.larrina.chatgpt.site/', sourceHref: 'https://github.com/larrinamsalva/Laughrina', action: 'Enter the GiggleVerse', featured: true,
+    keywords: 'comedy humor jokes storytelling giggleverse family character maker dj avatar practice stage original laughrina'
+  },
+  {
+    id: 'rtrn', name: 'RTRN Studio · Roads to Recognition Network', category: 'creative',
+    description: 'An original browser-based studio for tributes, interviews, podcasts and comedy. Choose a scene, mix music and sound effects, and record your own show on your device.',
+    badge: 'SHOW & RECORDING STUDIO', icon: '🎙️', color: 'pink', status: 'public',
+    href: 'https://larrinamsalva.github.io/RTRN/', sourceHref: 'https://github.com/larrinamsalva/RTRN', action: 'Open RTRN Studio', featured: true,
+    keywords: 'roads to recognition network rtrn tribute podcast interview guest music camera recording studio'
+  },
+  {
+    id: 'sidequest', name: 'SideQuest Club', category: 'games',
+    description: 'Take on twelve playful missions and practice practical life skills in another of Larrina’s learning adventures.',
+    badge: 'LIFE SKILLS ADVENTURES', icon: '🗺️', color: 'teal', status: 'public',
+    href: 'https://sidequest-club.larrina.chatgpt.site/', action: 'Explore SideQuest Club', featured: true,
+    keywords: 'sidequest club arcade learning games missions practical life skills kids family'
+  },
+  {
     id: 'dino-discovery', name: 'Dino Discovery World · 3D', category: 'games',
     description: 'Pick any of eight science chapters from the start, including Fossil Dig. Explore 80 missions with smoother 3D dinosaurs, field-guide rewards and a free-choice mission menu.',
-    badge: 'NEW · DINO ADVENTURE', icon: '🦕', color: 'teal', status: 'public',
+    badge: 'DINO ADVENTURE', icon: '🦕', color: 'teal', status: 'public',
     href: 'https://larrinamsalva.github.io/larriverse-arcade/games/dino-discovery-world/', sourceHref: 'https://github.com/larrinamsalva/larriverse-arcade', action: 'Explore Dino World', featured: true,
     keywords: 'dinosaur dinos paleontology prehistoric triassic jurassic cretaceous 3d fossils explorer science kids learning world'
   },
@@ -41,7 +62,7 @@ window.LARRINA_PROJECTS = [
   {
     id: 'chiptoons', name: 'ChipToons Studio', category: 'creative',
     description: 'Build original children’s cartoons from a thought, sketch or picture. Create characters, scenes, motion and sound, then export real WebM movies from your browser.',
-    badge: 'NEW · CARTOON STUDIO', icon: '🎬', color: 'pink', status: 'public',
+    badge: 'CARTOON STUDIO', icon: '🎬', color: 'pink', status: 'public',
     href: 'https://larrinamsalva.github.io/ChipToons/', sourceHref: 'https://github.com/larrinamsalva/ChipToons', action: 'Open ChipToons Studio', featured: true,
     keywords: 'chiptoons animation cartoons children kids creator storyboard character drawing video export little fixers'
   },
@@ -102,13 +123,6 @@ window.LARRINA_PROJECTS = [
     badge: 'SONGS WITH HEART', icon: '🎶', color: 'gold', status: 'public',
     href: 'https://suno.com/@larrinasalva', action: 'Explore the music', featured: false,
     keywords: 'roads to recognition music celebration tribute people farewell'
-  },
-  {
-    id: 'laughrina', name: 'Laughrina', category: 'creative',
-    description: 'A warm and witty comedy companion inspired by stories, everyday absurdities and a little good-natured mischief.',
-    badge: 'A LITTLE LAUGHTER', icon: '🌻', color: 'gold', status: 'public',
-    href: 'https://larrinamsalva.github.io/Laughrina/', sourceHref: 'https://github.com/larrinamsalva/Laughrina', action: 'Open Laughrina', featured: false,
-    keywords: 'comedy humor jokes storytelling rv dogs'
   },
   {
     id: 'github', name: 'Larrina on GitHub', category: 'creative',
