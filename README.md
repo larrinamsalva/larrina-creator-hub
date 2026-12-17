@@ -20,7 +20,9 @@ A colorful, mobile-friendly home for Larrina's learning games, helpful software,
 - [SCAM-A-LAX](https://larrinamsalva.github.io/SCAM-A-LAX/)
 - [Field Manager website](https://field-manager-website.vercel.app/)
 - [Chip Nasty's music on Suno](https://suno.com/@larrinasalva)
-- [Laughrina](https://larrinamsalva.github.io/Laughrina/)
+- [Laughrina’s GiggleVerse](https://laughrina.larrina.chatgpt.site/) — the updated comedy studio and seven family worlds, including character creation and comedy practice
+- [SideQuest Club](https://sidequest-club.larrina.chatgpt.site/) — 12 playful practical-life-skills missions
+- [RTRN Studio](https://larrinamsalva.github.io/RTRN/) — create and locally record tributes, interviews, podcasts, and comedy shows
 
 For hosted projects, **Open** buttons lead directly to the public app, game, or music page, not to the GitHub repository. A smaller optional developer link leads to source code. **LMS** has a prominent **Open LMS setup guide** link to the repository's local fictional-demo instructions, and is clearly labeled **not hosted online** rather than pretending the GitHub link launches a browser app. The ForgeOS link comes from the connected Vercel staging project's production-target deployment record, not from a guessed hostname; please check that the no-login `/demo` route is accessible before public promotion. Visit each destination in a normal browser after merging, especially ChipToons and ForgeOS.
 
